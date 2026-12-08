@@ -1,0 +1,1 @@
+{"description":"中国移动 App「签到有礼」每天 09:00 自动签到 + 每小时保活。先打开 App 签到页一次自动抓凭证。","name":"中国移动签到","task":[{"config":"0 9 * * * https://cdn.jsdelivr.net/gh/pppppeeeeccc/cmcc-qx-checkin@main/cmcc.js, tag=中国移动签到, enabled=true"},{"config":"0 * * * * https://cdn.jsdelivr.net/gh/pppppeeeeccc/cmcc-qx-checkin@main/cmcc-keepalive.js, tag=中国移动保活, enabled=true"}]}
